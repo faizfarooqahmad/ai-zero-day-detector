@@ -51,15 +51,15 @@ API Documentation: http://localhost:8000/docs
 Health Check: http://localhost:8000/health
 
 ### Project Structure
-src/ - Core source code
-dashboard/ - Real-time monitoring dashboard
-notebooks/ - Jupyter notebooks for experimentation
-tests/ - Unit and integration tests
-scripts/ - Utility scripts
-config/ - Configuration management
+- src/ - Core source code
+- dashboard/ - Real-time monitoring dashboard
+- notebooks/ - Jupyter notebooks for experimentation
+- tests/ - Unit and integration tests
+- scripts/ - Utility scripts
+- config/ - Configuration management
 
 ### API Documentation
-The system provides REST API endpoints for integration. See docs/api_reference.md for details.
+The system provides REST API endpoints for integration. Please refer to the docs/api_reference.md for details.
 
 ### Configuration
 Edit config/settings.py or environment variables in .env to modify system parameters.
